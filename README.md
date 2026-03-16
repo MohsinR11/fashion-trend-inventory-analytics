@@ -107,7 +107,7 @@ Phase 5 → Power BI Dashboard         8 pages, executive-level visuals
 
 ---
 
-## Power BI Dashboard — 8 Pages
+## Power BI Dashboard - 8 Pages
 
 | Page | Description |
 |---|---|
@@ -227,6 +227,7 @@ This project directly addresses problems faced by:
 
 **Mohsin Raza**
 Data Analyst | Fashion Retail & D2C Analytics
+
 [LinkedIn](https://linkedin.com/in/yourprofile) |
 [GitHub](https://github.com/yourusername)
 
